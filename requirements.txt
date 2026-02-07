@@ -1,0 +1,22 @@
+# Core libraries
+numpy
+pandas
+scikit-learn
+
+# Data collection
+requests
+tushare
+akshare
+
+# NLP
+jieba
+
+# Machine Learning
+xgboost
+lightgbm
+
+# Tools
+loguru
+
+# Environment variables (for secure API key management)
+python-dotenv
